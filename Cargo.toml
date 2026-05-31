@@ -1,0 +1,12 @@
+[workspace]
+members = ["crates/kiichain-sdk"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/kiichain/rust-kii-sdk"
+homepage = "https://kiichain.io"
+keywords = ["kiichain", "cosmos", "evm", "sdk", "blockchain"]
+categories = ["api-bindings", "cryptography::cryptocurrencies", "web-programming::http-client"]
+
